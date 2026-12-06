@@ -27,7 +27,7 @@ jobs:
       - name: Compilar plugin VST3 y app
         shell: bash
         run: |
-          cmake -S plugin -B build -G "Visual Studio 17 2022" -A x64
+          cmake -S plugin -B build -A x64
           cmake --build build --config Release --target DrumMirror_VST3 DrumMirror_Standalone --parallel
 
       - name: Python portátil + bibliotecas

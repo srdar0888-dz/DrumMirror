@@ -54,8 +54,8 @@ pkgbuild --root "$B/modelos_raiz" --identifier com.thedz.drummirror.modelos --ve
 
 # 5) instaladores finales con bienvenida y términos que hay que aceptar
 for tipo in programa modelos; do
-  if [ $tipo = programa ]; then pk=drummirror.pkg; id=com.thedz.drummirror; nom="DrumMirror $VER"; sal="DrumMirror-$VER.pkg"; bien="$B/recursos/bienvenida.html"
-  else pk=modelos.pkg; id=com.thedz.drummirror.modelos; nom="DrumMirror Modelos $VER"; sal="DrumMirror-Modelos-$VER.pkg"; bien="$B/recursos/bienvenida_modelos.html"; fi
+  if [ $tipo = programa ]; then pk=drummirror.pkg; id=com.thedz.drummirror; nom="DrumMirror $VER beta"; sal="DrumMirror-$VER-beta-Mac.pkg"; bien="$B/recursos/bienvenida.html"
+  else pk=modelos.pkg; id=com.thedz.drummirror.modelos; nom="DrumMirror Modelos $VER"; sal="DrumMirror-Modelos-$VER-Mac.pkg"; bien="$B/recursos/bienvenida_modelos.html"; fi
   cat > "$B/dist_$tipo.xml" <<XML
 <?xml version="1.0" encoding="utf-8"?>
 <installer-gui-script minSpecVersion="2">
