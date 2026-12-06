@@ -1,0 +1,21 @@
+# nunca subir: modelos, canciones, resultados, compilados, instaladores
+_libs/
+build/
+*.onnx
+*.pkg
+*.wav
+*.mp3
+*.flac
+*.aif
+*.aiff
+*.m4a
+*.mid
+Resultados/
+Entrada/
+__pycache__/
+*.pyc
+.DS_Store
+aceptacion_terminos.json
+tiempos.json
+errores.txt
+log.txt

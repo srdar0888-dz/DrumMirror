@@ -1,0 +1,156 @@
+DrumMirror — Términos de uso
+
+Versión 1.0 — 29 de noviembre de 2026
+
+Lee estos términos antes de usar DrumMirror. Al instalar, abrir o usar DrumMirror (la aplicación, el plugin VST3/AU y sus archivos), aceptas estos términos. Si no estás de acuerdo, no lo uses y bórralo de tu computadora.
+
+1. Qué es DrumMirror
+DrumMirror es una herramienta gratuita que separa la batería de un audio usando modelos de inteligencia artificial, arma un kit de sonidos y un patrón MIDI, y los pone a disposición dentro de tu programa de música (DAW).
+
+"El autor" se refiere a TheDZ, creador de DrumMirror. "Tú" o "el usuario" se refiere a cualquier persona que use DrumMirror.
+
+2. Licencia
+- DrumMirror se entrega gratis. No se cobra por descargarlo ni por usarlo.
+- El código de DrumMirror se distribuye bajo la licencia GNU AGPL versión 3 (archivo licencias/AGPL-3.0.txt). Esa licencia te da derecho a usar, estudiar, modificar y compartir el código, siempre que cumplas sus condiciones.
+- Los modelos de inteligencia artificial que usa DrumMirror no son del autor: pertenecen a sus creadores y tienen sus propias condiciones (ver AVISOS_DE_TERCEROS.md). Debes respetarlas. En particular, solo puedes usarlos para fines no comerciales de la forma que esas condiciones permitan.
+- Los demás componentes de terceros (bibliotecas, kits de desarrollo) se usan bajo sus propias licencias, listadas en AVISOS_DE_TERCEROS.md.
+
+3. Uso bajo tu propio riesgo
+- DrumMirror se entrega "TAL CUAL" ("AS IS"), SIN GARANTÍAS DE NINGÚN TIPO, ni expresas ni implícitas. Esto incluye, sin limitarse a ellas, garantías de funcionamiento, de calidad de los resultados, de compatibilidad con tu computadora, tu sistema operativo o tu DAW, de ausencia de errores, y de idoneidad para un fin determinado.
+- DrumMirror usa intensamente el procesador, la memoria y, en algunos equipos, la tarjeta gráfica. Esto puede hacer que la computadora se caliente, se ponga lenta, se congele o se reinicie, que el DAW se cierre de forma inesperada, o que se pierda trabajo que no estaba guardado.
+- Eres el único responsable de:
+  - comprobar que tu equipo es adecuado para usar DrumMirror;
+  - guardar y respaldar tus proyectos y archivos antes de usarlo;
+  - vigilar la temperatura y el funcionamiento de tu equipo;
+  - cuidar el volumen: los sonidos generados pueden ser fuertes. Baja el volumen antes de reproducir, especialmente con audífonos.
+
+4. Limitación de responsabilidad
+En la máxima medida permitida por la ley aplicable, el autor no será responsable de ningún daño, pérdida o perjuicio, directo o indirecto, que resulte del uso o de la imposibilidad de usar DrumMirror. Esto incluye, entre otros:
+- daños a tu computadora, a sus componentes o a cualquier otro equipo (por ejemplo, sobrecalentamiento, fallas de hardware, interfaces de audio, parlantes o audífonos);
+- pérdida o corrupción de datos, proyectos, archivos o grabaciones;
+- fallas o cierres de tu DAW, del sistema operativo o de otros programas;
+- daños a tu audición o a la de terceros;
+- pérdidas económicas, de ingresos, de oportunidades o de tiempo;
+- reclamos de terceros relacionados con el contenido que proceses o publiques.
+
+Si la ley de tu país no permite excluir alguna de estas responsabilidades, la responsabilidad del autor se limita al máximo permitido, y en ningún caso superará lo que pagaste por DrumMirror (es decir, cero, porque es gratis).
+
+5. Tu contenido y los derechos de autor
+- Eres el único responsable del audio que cargas en DrumMirror y de lo que haces con los resultados (la batería separada, los sonidos sueltos, el kit, el patrón MIDI y cualquier otro archivo).
+- Las canciones y grabaciones suelen estar protegidas por derechos de autor y derechos conexos. Separar, copiar o reutilizar partes de una canción ajena puede requerir permiso de sus dueños (artistas, productores, sellos discográficos o editoriales).
+- Antes de publicar, vender, distribuir o usar comercialmente cualquier resultado obtenido a partir de una obra ajena, debes asegurarte de tener los permisos necesarios. El autor de DrumMirror no otorga ningún derecho sobre el contenido que tú proceses.
+- No uses DrumMirror para infringir derechos de autor, marcas u otros derechos de terceros, ni para ninguna actividad ilegal.
+- El autor no revisa, no almacena y no controla el audio que procesas: todo ocurre en tu computadora.
+
+6. Lo que no está permitido
+No puedes:
+- vender DrumMirror, ni cobrar por él, ni incluirlo en un producto o servicio de pago junto con los modelos de IA, ni usar esos modelos con fines comerciales si sus condiciones no lo permiten;
+- quitar o cambiar los créditos, avisos de licencia o avisos de derechos de autor del autor o de terceros;
+- presentar DrumMirror o una versión modificada como si fuera oficial o del autor, si no lo es;
+- usar DrumMirror para infringir derechos de terceros o para actividades ilegales.
+
+Cualquier modificación o redistribución del código debe cumplir la licencia AGPL v3.
+
+7. Marcas de terceros
+VST es una marca registrada de Steinberg Media Technologies GmbH. Audio Units y macOS son marcas de Apple Inc. Ableton y Live son marcas de Ableton AG. FL Studio es marca de Image-Line Software. Todas las demás marcas pertenecen a sus dueños. Su mención solo indica compatibilidad y no implica patrocinio, asociación ni respaldo de esas empresas.
+
+8. Privacidad
+DrumMirror funciona en tu computadora y no envía tu audio a internet. Detalles en PRIVACIDAD.md.
+
+9. Indemnidad
+Aceptas defender y dejar libre de responsabilidad al autor frente a cualquier reclamo, daño, costo o gasto (incluidos honorarios legales razonables) que resulte de tu uso de DrumMirror, del contenido que proceses o publiques, o de que no cumplas estos términos o las leyes aplicables.
+
+10. Cambios, actualizaciones y fin del servicio
+- El autor puede cambiar, actualizar, reemplazar componentes (incluidos los modelos de IA) o dejar de ofrecer DrumMirror en cualquier momento y sin aviso previo.
+- El autor puede actualizar estos términos. La versión vigente estará disponible junto a DrumMirror. Si sigues usándolo después de un cambio, aceptas la nueva versión.
+- Si no cumples estos términos, tu permiso para usar DrumMirror termina automáticamente, y debes dejar de usarlo y borrarlo.
+
+11. Reclamos y contacto
+Si eres titular de derechos y crees que algo en DrumMirror o en su distribución infringe tus derechos, o tienes cualquier consulta, escribe a srdar0888@gmail.com. Los reclamos se atienden lo antes posible y, si corresponde, se retirará el contenido o componente señalado.
+
+12. Disposiciones generales
+- Si alguna parte de estos términos no es válida, el resto sigue vigente.
+- Estos términos se rigen por las leyes de los Estados Unidos de América, sin perjuicio de los derechos que la ley de tu país te garantice como consumidor y que no puedan renunciarse.
+- Debes ser mayor de edad en tu país, o contar con el permiso de tu madre, padre o tutor, para aceptar estos términos.
+- Estos términos, junto con las licencias mencionadas, son el acuerdo completo entre tú y el autor sobre DrumMirror.
+- Este documento existe en español y en inglés. Si hay diferencias, prevalece la versión en español.
+
+
+==========================================
+
+DrumMirror — Terms of Use
+
+Version 1.0 — November 29, 2026
+
+Please read these terms before using DrumMirror. By installing, opening or using DrumMirror (the application, the VST3/AU plug-in and its files), you agree to these terms. If you do not agree, do not use it and delete it from your computer.
+
+1. What DrumMirror is
+DrumMirror is a free tool that separates the drums from audio using artificial-intelligence models, builds a kit of sounds and a MIDI pattern, and makes them available inside your music software (DAW).
+
+"The author" means TheDZ, creator of DrumMirror. "You" or "the user" means anyone who uses DrumMirror.
+
+2. License
+- DrumMirror is provided free of charge.
+- DrumMirror's code is distributed under the GNU AGPL version 3 (file licencias/AGPL-3.0.txt), which lets you use, study, modify and share the code, provided you follow its conditions.
+- The AI models used by DrumMirror do not belong to the author: they belong to their creators and have their own conditions (see AVISOS_DE_TERCEROS.md). You must respect them. In particular, you may only use them for non-commercial purposes, as far as those conditions allow.
+- Other third-party components (libraries, SDKs) are used under their own licenses, listed in AVISOS_DE_TERCEROS.md.
+
+3. Use at your own risk
+- DrumMirror is provided "AS IS", WITHOUT WARRANTY OF ANY KIND, express or implied, including but not limited to warranties of operation, quality of results, compatibility with your computer, operating system or DAW, absence of errors, merchantability and fitness for a particular purpose.
+- DrumMirror makes heavy use of the processor, memory and, on some machines, the graphics card. This may cause your computer to heat up, slow down, freeze or restart, your DAW to close unexpectedly, or unsaved work to be lost.
+- You alone are responsible for:
+  - checking that your equipment is suitable for DrumMirror;
+  - saving and backing up your projects and files before using it;
+  - monitoring the temperature and operation of your equipment;
+  - watching the volume: generated sounds can be loud. Lower the volume before playback, especially with headphones.
+
+4. Limitation of liability
+To the maximum extent permitted by applicable law, the author shall not be liable for any damage, loss or harm, direct or indirect, arising from the use of or inability to use DrumMirror, including but not limited to:
+- damage to your computer, its components or any other equipment (e.g. overheating, hardware failure, audio interfaces, speakers or headphones);
+- loss or corruption of data, projects, files or recordings;
+- crashes of your DAW, operating system or other software;
+- damage to your hearing or that of others;
+- financial loss, loss of income, opportunities or time;
+- third-party claims related to content you process or publish.
+
+Where the law does not allow excluding some of these liabilities, the author's liability is limited to the maximum extent permitted and shall never exceed the amount you paid for DrumMirror (zero, as it is free).
+
+5. Your content and copyright
+- You alone are responsible for the audio you load into DrumMirror and for what you do with the results (separated drums, one-shots, kits, MIDI patterns and any other files).
+- Songs and recordings are usually protected by copyright and related rights. Separating, copying or reusing parts of someone else's song may require permission from its owners (artists, producers, record labels or publishers).
+- Before publishing, selling, distributing or commercially using any result derived from someone else's work, you must make sure you have the necessary permissions. The author grants no rights over the content you process.
+- Do not use DrumMirror to infringe copyright, trademarks or other third-party rights, or for any illegal activity.
+- The author does not review, store or control the audio you process: everything happens on your computer.
+
+6. What is not allowed
+You may not:
+- sell DrumMirror, charge for it, or include it in a paid product or service together with the AI models, or use those models commercially where their conditions do not allow it;
+- remove or alter credits, license notices or copyright notices of the author or third parties;
+- present DrumMirror or a modified version as official or as the author's when it is not;
+- use DrumMirror to infringe third-party rights or for illegal activities.
+
+Any modification or redistribution of the code must comply with the AGPL v3.
+
+7. Third-party trademarks
+VST is a registered trademark of Steinberg Media Technologies GmbH. Audio Units and macOS are trademarks of Apple Inc. Ableton and Live are trademarks of Ableton AG. FL Studio is a trademark of Image-Line Software. All other trademarks belong to their owners. Their mention only indicates compatibility and does not imply sponsorship, association or endorsement.
+
+8. Privacy
+DrumMirror runs on your computer and does not send your audio to the internet. See PRIVACIDAD.md (bilingual).
+
+9. Indemnification
+You agree to defend and hold the author harmless from any claim, damage, cost or expense (including reasonable legal fees) arising from your use of DrumMirror, the content you process or publish, or your breach of these terms or applicable law.
+
+10. Changes, updates and discontinuation
+- The author may change, update, replace components (including the AI models) or stop offering DrumMirror at any time without prior notice.
+- The author may update these terms. The current version will be available with DrumMirror. Continuing to use it after a change means you accept the new version.
+- If you breach these terms, your permission to use DrumMirror ends automatically and you must stop using and delete it.
+
+11. Claims and contact
+If you are a rights holder and believe something in DrumMirror or its distribution infringes your rights, or you have any question, write to srdar0888@gmail.com. Claims are handled as soon as possible and, where appropriate, the indicated content or component will be removed.
+
+12. General
+- If any part of these terms is invalid, the rest remains in force.
+- These terms are governed by the laws of the United States of America, without prejudice to consumer rights that your local law grants and that cannot be waived.
+- You must be of legal age in your country, or have permission from a parent or guardian, to accept these terms.
+- These terms, together with the licenses mentioned, are the entire agreement between you and the author regarding DrumMirror.
+- This document exists in Spanish and English. In case of differences, the Spanish version prevails.

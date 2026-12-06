@@ -1,0 +1,67 @@
+# Compila DrumMirror para Windows y arma el instalador (.exe) en una PC Windows de GitHub.
+name: Windows
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: JUCE 9 (misma versión que en Mac)
+        shell: bash
+        run: |
+          git init _libs/JUCE && cd _libs/JUCE
+          git remote add origin https://github.com/juce-framework/JUCE.git
+          git fetch --depth 1 origin 654bdbc7a9db0dae90849b44abe91f339e9f0768
+          git checkout FETCH_HEAD
+
+      - name: WebView2 (para la ventana del plugin)
+        shell: pwsh
+        run: |
+          Register-PackageSource -ProviderName NuGet -Name nugetRepo -Location https://www.nuget.org/api/v2 -Force | Out-Null
+          Install-Package Microsoft.Web.WebView2 -Scope CurrentUser -Source nugetRepo -Force | Out-Null
+
+      - name: Compilar plugin VST3 y app
+        shell: bash
+        run: |
+          cmake -S plugin -B build -G "Visual Studio 17 2022" -A x64
+          cmake --build build --config Release --target DrumMirror_VST3 DrumMirror_Standalone --parallel
+
+      - name: Python portátil + bibliotecas
+        shell: bash
+        run: |
+          curl -sSfL -o py.tar.gz "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.11.18%2B20261201-x86_64-pc-windows-msvc-install_only_stripped.tar.gz"
+          mkdir -p stage && tar -xzf py.tar.gz -C stage
+          stage/python/python.exe -m pip install -q --no-cache-dir "numpy==2.4.6" "scipy==1.17.1" "soundfile==0.14.0" "onnxruntime==1.32.0"
+          stage/python/python.exe -c "import numpy,scipy.signal,scipy.ndimage,soundfile,onnxruntime as o;print('ok',o.get_available_providers())"
+          rm -rf stage/python/Lib/site-packages/pip* stage/python/Lib/site-packages/setuptools* stage/python/Lib/test stage/python/Lib/idlelib stage/python/Lib/tkinter stage/python/Lib/ensurepip stage/python/tcl stage/python/Scripts
+          find stage/python -type d \( -name tests -o -name __pycache__ \) -prune -exec rm -rf {} +
+          rm -rf stage/python/Lib/site-packages/onnxruntime/{transformers,quantization,tools,datasets,backend}
+          ls stage/python
+
+      - name: Juntar archivos
+        shell: bash
+        run: |
+          mkdir -p stage/app
+          cp app/*.py app/ui.html stage/app/ && cp -r app/_plantillas stage/app/
+          cp -r legal stage/app/legal && cp LICENSE NOTICE.md stage/app/
+          cp -r build/DrumMirror_artefacts/Release/VST3/DrumMirror.vst3 stage/
+          cp build/DrumMirror_artefacts/Release/Standalone/DrumMirror.exe stage/
+          find stage -maxdepth 2 | head -40
+
+      - name: Instalador (Inno Setup)
+        shell: pwsh
+        run: |
+          if (-not (Get-Command iscc -ErrorAction SilentlyContinue)) { choco install innosetup -y --no-progress | Out-Null }
+          $iscc = (Get-Command iscc -ErrorAction SilentlyContinue).Source
+          if (-not $iscc) { $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" }
+          & $iscc herramientas\instalador\windows\drummirror.iss
+          Get-ChildItem salida
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DrumMirror-Windows
+          path: salida/*.exe
