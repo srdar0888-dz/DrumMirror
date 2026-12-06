@@ -22,8 +22,7 @@ static void arrancarServidor()
                                            "--modelos", DrumMirrorProcessor::instalacion().getChildFile ("modelos").getFullPathName() });
     juce::ChildProcess p;
     p.start (args, 0);
-    return;
-   #endif
+   #else
     auto py = app.getParentDirectory().getChildFile ("python/bin/python3");            // instalado
     if (! py.existsAsFile()) py = app.getParentDirectory().getChildFile ("venv_onnx/bin/python");   // desarrollo
     juce::String env;
@@ -40,6 +39,7 @@ static void arrancarServidor()
     juce::ChildProcess p;
     p.start (juce::StringArray { "/bin/sh", "-c", cmd }, 0);
     p.waitForProcessToFinish (2000);
+   #endif
 }
 
 static juce::File carpetaDescargas()
